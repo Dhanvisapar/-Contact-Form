@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: Poppins, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #4158D0;  /* Solid blue */
+}
+
+
+.container {
+    width: 420px;
+    padding: 30px;
+    background: rgba(255,255,255,0.15);
+    backdrop-filter: blur(15px);
+    border-radius: 15px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.2);
+    color: #fff;
+}
+
+/* Floating label input fields */
+.input-field {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-field input,
+.input-field textarea {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    border-radius: 8px;
+    background: rgba(255,255,255,0.25);
+    color: #fff;
+    transition: 0.3s ease;
+}
+
+.input-field input:focus,
+.input-field textarea:focus {
+    background: rgba(255,255,255,0.35);
+}
+
+.input-field label {
+    position: absolute;
+    top: 13px;
+    left: 14px;
+    color: #fff;
+    pointer-events: none;
+    transition: 0.3s;
+    opacity: 0.7;
+}
+
+.input-field input:focus + label,
+.input-field input:valid + label,
+.input-field textarea:focus + label,
+.input-field textarea:valid + label {
+    top: -12px;
+    left: 10px;
+    font-size: 14px;
+    opacity: 1;
+}
+
+.error {
+    font-size: 14px;
+    color: #ff5f5f;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Invalid fields */
+.invalid {
+    border: 2px solid #ff5252 !important;
+}
+
+/* 🔥 PROFESSIONAL SEND BUTTON */
+.btn {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+
+    background: linear-gradient(135deg, #FF6B6B, #FF8E53);
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+
+    box-shadow: 0 4px 12px rgba(255, 120, 80, 0.5);
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 18px rgba(255, 120, 80, 0.8);
+}
+
+.btn:active {
+    transform: translateY(0px) scale(0.98);
+}
+
+/* Success Message Popup */
+.popup {
+    display: none;
+    margin-top: 15px;
+    padding: 12px;
+    background: #4CAF50;
+    text-align: center;
+    border-radius: 6px;
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(-10px);}
+    to { opacity: 1; transform: translateY(0);}
+}

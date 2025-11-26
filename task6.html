@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Contact Form</title>
+    <link rel="stylesheet" href="task6.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Contact Us</h2>
+
+        <form id="contactForm">
+            
+            <div class="input-field">
+                <input type="text" id="name" required />
+                <label>Name</label>
+                <small class="error" id="nameError"></small>
+            </div>
+
+            <div class="input-field">
+                <input type="email" id="email" required />
+                <label>Email</label>
+                <small class="error" id="emailError"></small>
+            </div>
+
+            <div class="input-field">
+                <textarea id="message" rows="4" required></textarea>
+                <label>Message</label>
+                <small class="error" id="messageError"></small>
+            </div>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div id="successPopup" class="popup">
+            <p>Message Sent Successfully 🎉</p>
+        </div>
+    </div>
+
+    <script src="task6.js"></script>
+</body>
+</html>
